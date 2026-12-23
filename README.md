@@ -1,16 +1,31 @@
-## Hi there 👋
+# Howdy, I'm Harbor459 🎨
 
-<!--
-**Harbor459/Harbor459** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer · SQL & PostgreSQL
 
-Here are some ideas to get you started:
+> Good evening. Data engineer, Java & Kotlin enjoyer. Enjoys drones and skateboarding. 🍵 ⌨️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Daily drivers
+
+- `Julia`
+- `Perl`
+- `Go`
+- `Haskell`
+- `Python & Flask`
+- `Java`
+
+### Fun fact
+
+- ⚡ My editor config is older than some of my repos.
+
+### When I'm not coding
+
+- Big on birdwatching
+- Weekends are for side projects and long walks
+
+### A few things about me
+
+- 🔭 Currently building an open-source library
+- 💬 Ask me about automation
+- 🌱 Learning Romanian and Mandarin
+
+_Cheers!_
